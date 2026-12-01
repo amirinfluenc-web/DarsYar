@@ -1,0 +1,6 @@
+{
+ "name":"darsyar-android","version":"1.0.0","private":true,
+ "scripts":{"build":"vite build","android:init":"npx cap add android","android:sync":"npm run build && npx cap sync android"},
+ "dependencies":{"@capacitor/core":"^7.4.3","@capacitor/local-notifications":"^7.0.2","@capacitor/android":"^7.4.3"},
+ "devDependencies":{"@capacitor/cli":"^7.4.3","vite":"^6.3.5"}
+}
